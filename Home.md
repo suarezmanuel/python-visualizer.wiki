@@ -11,6 +11,8 @@ where does this function originate? what definitions does this function use, are
 - I need a tool to check where is the imported function's definition
 - I need a graphing tool to draw the module-graph
 - I need a tool to check where a definition is being used
+- I need a tool to check circular imports
+- I need a tool to plot circular imports in the module graph
 
 ## Which programming language/s
 - python, I want to leverage either the python interpreter or a static code analyzer
@@ -21,6 +23,8 @@ where does this function originate? what definitions does this function use, are
 - I do not want to run arbitrary code, all analyzing must be static
 
 ### graphing modules
+- the graph is directed
+- libraries should not have outgoing edges, they shouldnt be recursed into
 - receive node names to not analyze, like `typing` library, it doesn't tell much about a module
 - disconnected sub-graphs need to be separated and colored differently, with an outline or a grouping
 - disconnected sub-graphs of similar qualities need to be organized, each given an index. Maybe based on sum of degrees
