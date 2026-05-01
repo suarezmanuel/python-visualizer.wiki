@@ -21,6 +21,7 @@ where does this function originate? what definitions does this function use, are
 - I do not want to run arbitrary code, all analyzing must be static
 
 ### graphing modules
+- receive node names to not analyze, like `typing` library, it doesn't tell much about a module
 - disconnected sub-graphs need to be separated and colored differently, with an outline or a grouping
-- disconnected sub-graphs of similar qualities need to be organized, each given an index. Maybe based on sum of degrees.
-- merge sub-graphs that are very similar, make it so all modules with only one node are merged into one sub-graph.
+- disconnected sub-graphs of similar qualities need to be organized, each given an index. Maybe based on sum of degrees
+- merge sub-graphs that are very similar, make it so all modules with only one node are merged into one sub-graph
